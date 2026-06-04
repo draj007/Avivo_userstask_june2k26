@@ -2,7 +2,7 @@
 
 This repository contains:
 
-- `frontend/` → React app (Vite) that consumes `https://dummyjson.com/users` and provides local add/delete/search/refresh.
+- `frontend/` → React app (Vite) that consumes `https://dummyjson.com/users`
 - `backend/` → Node.js (Express) API that serves users from MySQL (mimicking required fields).
 
 ## Quick Start
